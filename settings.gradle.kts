@@ -37,3 +37,4 @@ dependencyResolutionManagement {
 include(":androidApp")
 include(":shared")
 include(":auth")
+include("core:network")
